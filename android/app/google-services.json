@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "714721495493",
+    "project_id": "news-pager",
+    "storage_bucket": "news-pager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714721495493:android:a7f1b07df1db9b1d4563ac",
+        "android_client_info": {
+          "package_name": "com.company.news_pager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkxUdp4I07pStFKfkYs1Dr8o-pBAbo_aU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
